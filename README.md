@@ -28,7 +28,7 @@ python scripts/plot_results.py
 jupyter notebook notebooks/smart_dice_rl.ipynb
 ```
 
-Training all algorithms on all three boards can take time. Start with `--boards 30 --timesteps 20000`, then run the full experiment. TensorBoard logs are written to `logs/`.
+Training all algorithms on all three boards can take time. Start with `--boards 30 --timesteps 20000 --eval-episodes 25`, then run the full experiment. TensorBoard logs are written to `logs/`.
 
 ## MDP and rules
 
@@ -61,4 +61,4 @@ The Sudoku and Rubik's Cube Kaggle datasets supplied in the project prompt are n
 
 ## Reproducibility
 
-Record Python/package versions, OS, hardware, training steps, seed, board transition JSON, evaluation count, and any changed hyperparameters in `reports/REPORT.md`. Keep the generated `models/` and `results/` when submitting your final measured results.
+Record Python/package versions, OS, hardware, training steps, seed, board transition JSON, evaluation count, and any changed hyperparameters in `reports/REPORT.md`. Keep the generated `models/` and `results/` when submitting your final measured results. Training evaluates the current policy every 10,000 steps on 200 episodes by default and writes `results/training_curves.csv`; `scripts/plot_results.py` creates learning curves from these checkpoints and a final metrics table from the separate evaluation run.

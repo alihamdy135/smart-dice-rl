@@ -29,7 +29,7 @@ All three are implemented via Stable-Baselines3. Tabular Q-Learning and SARSA ar
 | Medium | 50 | 5 | 5 | TODO | TODO |
 | Large | 100 | 8 | 8 | TODO | TODO |
 
-Keep board layout, reward function, evaluation episodes, and seed sets consistent across algorithms. Report versions, hardware, hyperparameters, and total environment steps. Suggested convergence criterion: first checkpoint with at least 95% success over 200 evaluation episodes, maintained at the next two checkpoints; otherwise state not converged within the budget.
+Keep board layout, reward function, evaluation episodes, and seed sets consistent across algorithms. Training evaluates every 10,000 environment steps (200 episodes by default); the script writes `training_curves.csv` for reward, success rate, and mean moves. Use these checkpoints for the convergence rule. Report versions, hardware, hyperparameters, and total environment steps. Suggested convergence criterion: first checkpoint with at least 95% success over 200 evaluation episodes, maintained at the next two checkpoints; otherwise state not converged within the budget.
 
 ## Metrics and baselines
 Win percentage, mean steps, mean cumulative reward, variation across seeds, and training budget to convergence. Compare with random actions and BFS shortest path. BFS is an exact planner for each fully known deterministic board and may be better suited to that setting than RL. RL’s case is stronger for stochastic/dynamic layouts or partial information, but the environment and observation must model those conditions fairly.

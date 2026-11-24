@@ -32,7 +32,7 @@
 
 ## Results/report
 - [x] Report template and question checklist.
-- [x] Evaluation CSV and plot scripts.
+- [x] Periodic evaluation checkpoints and CSV/plot scripts for reward, success rate, and moves.
 - [ ] Run training and evaluation.
 - [ ] Produce reward, success-rate and moves plots.
 - [ ] Fill results table with measured values (include variability).
