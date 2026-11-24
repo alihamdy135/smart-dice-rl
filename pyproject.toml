@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-dice-rl"
+version = "0.1.0"
+description = "Gymnasium environment and DRL benchmark for the Smart Dice Board Game"
+requires-python = ">=3.10"
+dependencies = ["gymnasium>=1.0,<2", "stable-baselines3[extra]>=2.6,<3", "numpy>=1.24", "pandas>=2.0", "matplotlib>=3.7", "torch>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "jupyter>=1", "ipykernel>=6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
