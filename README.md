@@ -2,6 +2,10 @@
 
 Course project implementing the attached Smart Dice board as a Gymnasium environment and comparing **DQN, PPO, and A2C** using Stable-Baselines3. It includes deterministic boards, seeded generation, BFS/random baselines, evaluation scripts, a report template, and a notebook.
 
+## Full course notebook (recommended)
+
+Run [`notebooks/smart_dice_rl.ipynb`](notebooks/smart_dice_rl.ipynb) from top to bottom in Kaggle or Jupyter. This self-contained notebook implements **Q-Learning, SARSA, DQN, PPO and A2C**, random and BFS references, 30/50/100-square boards, three seeds, episode-based learning curves and sustained convergence, held-out layouts, dynamic DQN, reward ablation, and stochastic dice with a one-use avoidance action. The full profile uses a cooperative 105-minute budget with per-run caps and saves a completion manifest, CSVs, figures, checkpoints, report and ZIP. CPU is recommended even with a T4 accelerator. Time-capped runs are marked as incomplete; no full measured results are committed yet. Use `QUICK=True` only for a smoke test. The older standalone command-line scripts below remain a three-deep-agent demonstration and are not the full assignment workflow.
+
 ## Project status
 
 This repository contains the complete experiment workflow. No trained results are claimed until you run the training and evaluation commands below; generated model files and CSV/plot outputs are intentionally not committed.
@@ -47,7 +51,7 @@ Reward magnitudes follow the attached handout as a starting point, not as a guar
 - **PPO:** on-policy actor-critic with clipped policy updates; robust, broadly applicable comparison.
 - **A2C:** synchronous actor-critic using rollout advantages; simpler update scheme and useful speed/stability contrast.
 
-All use identical board layouts and evaluation seeds. DQN, PPO, and A2C are DRL algorithms. The handout also mentions tabular Q-Learning and SARSA; implement those only as optional non-deep baselines if required.
+All use identical board layouts and evaluation seeds. DQN, PPO, and A2C are DRL algorithms. The handout also mentions tabular Q-Learning and SARSA; both are required for the handout's comparison and are implemented in the full course notebook.
 
 ## Experiments and evaluation
 
